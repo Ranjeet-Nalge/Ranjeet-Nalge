@@ -1,108 +1,92 @@
 # Hi, I'm Ranjeet 👋
 
-Python Backend Developer with 3+ years of experience building REST APIs and backend applications using Python, Django, Django REST Framework, FastAPI and PostgreSQL.
+Python Developer with 3+ years of professional experience in backend development using Python, FastAPI, MySQL and REST APIs.
 
-I enjoy designing backend systems, building scalable APIs, debugging production issues and improving application performance. Currently focused on writing clean backend code, Dockerizing applications and strengthening backend architecture.
+Experienced in API development, third-party API integrations, database operations and production debugging. Additional hands-on experience with Django, Django REST Framework, PostgreSQL, Pandas and Docker through personal projects.
 
----
-
-# Tech Stack
-
-## Backend
-
-- Python
-- Django
-- Django REST Framework
-- FastAPI
-- REST APIs
-- SQLAlchemy
-- JWT Authentication
-
-## Database
-
-- PostgreSQL
-- MySQL
-
-## Tools
-
-- Git
-- GitHub
-- Docker
-- Postman
-- Swagger / OpenAPI
-- Linux Basics
+Interested in backend development, data processing and ETL pipelines.
 
 ---
 
-# Featured Projects
+## Tech Stack
 
-## 🎫 Support Ticket Management API
+**Programming:** Python
 
-A RESTful backend application for managing support tickets.
+**Frameworks:** FastAPI, Django, Django REST Framework (DRF)
 
-### Features
+**Databases:** MySQL, PostgreSQL, SQL
 
-- JWT Authentication
-- CRUD APIs
-- PostgreSQL
-- Docker
-- Filtering
-- Search
-- Ordering
-- Pagination
-- User-specific ticket ownership
+**Backend Development:** REST APIs, SQLAlchemy, Pydantic, JWT Authentication, Third-party API Integrations
 
-Repository:
+**Data Processing:** Pandas, ETL, Data Cleaning and Validation
 
-➡️ https://github.com/Ranjeet-Nalge/support-ticket-management-api
+**Testing:** pytest, Postman
+
+**Tools:** Git, GitHub, Docker, Swagger/OpenAPI
 
 ---
 
-## 📝 Employee Leave Management API
+## Featured Projects
 
-Backend application for managing employee leave requests.
+### 📊 Customer Data Processing & Integration API
 
-### Features
+A FastAPI-based ETL application for importing, cleaning, validating and storing customer records from CSV files.
 
-- JWT Authentication
-- CRUD APIs
-- PostgreSQL
-- Docker
-- Leave validation
-- Filtering
-- Search
-- Ordering
-- Pagination
-- Employee-specific leave management
+- CSV processing and data cleaning using Pandas.
+- Missing-value handling and duplicate detection.
+- MySQL storage using SQLAlchemy.
+- Customer retrieval and import history APIs.
+- Basic automated testing using pytest.
 
-Repository:
+**Tech Stack:** Python, FastAPI, Pandas, MySQL, SQLAlchemy, Pydantic, pytest.
 
-➡️ https://github.com/Ranjeet-Nalge/employee-leave-management-system
+[View Repository](https://github.com/Ranjeet-Nalge/customer-data-etl-api)
 
 ---
 
+### 🎫 Support Ticket Management API
 
+A RESTful backend application for managing support tickets, assignments, priorities and ticket status.
 
-# Currently Learning
+- JWT authentication.
+- Ticket creation, retrieval, updating and deletion.
+- Filtering, searching and ordering.
+- PostgreSQL integration and Docker configuration.
 
-- Advanced Django REST Framework
-- PostgreSQL Query Optimization
-- Docker & Deployment
-- CI/CD Basics
-- Backend System Design
+**Tech Stack:** Python, Django, DRF, PostgreSQL, JWT, Docker.
+
+[View Repository](https://github.com/Ranjeet-Nalge/support-ticket-management-api)
 
 ---
 
-# Connect With Me
+### 📋 Employee Leave Management API
+
+A backend application for managing employee leave requests.
+
+- JWT authentication and employee-specific leave management.
+- Leave request validation.
+- Filtering, searching, ordering and pagination.
+- Relational database models using PostgreSQL.
+
+**Tech Stack:** Python, Django, DRF, PostgreSQL, JWT, Docker.
+
+[View Repository](https://github.com/Ranjeet-Nalge/employee-leave-management-system)
+
+---
+
+## Currently Learning
+
+- Advanced SQL and Query Optimization
+- Data Processing and ETL Pipelines
+- Django and Django RESTFramework
+- Docker and Application Deployment
+
+---
+
+## Connect With Me
 
 📍 Pune, India
 
-📧 ranjeet7nalge@gmail.com
+📧 [Email](mailto:ranjeet7nalge@gmail.com)
 
-💼 LinkedIn
-
-https://linkedin.com/in/ranjeet-nalge-python
-
----
-
-⭐ Open to Python Backend Developer opportunities.
+💼 [LinkedIn](https://linkedin.com/in/ranjeet-nalge-python)
